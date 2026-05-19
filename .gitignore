@@ -1,6 +1,15 @@
+# macOS
+.DS_Store
+
 # Xcode
 #
 # gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## Shared workspace data (keep only Package.resolved tracked)
+**/xcshareddata/*
+!**/xcshareddata/swiftpm
+**/xcshareddata/swiftpm/*
+!**/xcshareddata/swiftpm/Package.resolved
 
 ## User settings
 xcuserdata/
@@ -42,21 +51,8 @@ playground.xcworkspace
 # Add this line if you want to avoid checking in source code from the Xcode workspace
 # *.xcworkspace
 
-# Carthage
-#
-# Add this line if you want to avoid checking in source code from Carthage dependencies.
-# Carthage/Checkouts
+.build/
 
-Carthage/Build/
+*.gguf
 
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo.
-# Instead, use fastlane to re-generate the screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://docs.fastlane.tools/best-practices/source-control/#source-control
-
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots/**/*.png
-fastlane/test_output
+.claude/
