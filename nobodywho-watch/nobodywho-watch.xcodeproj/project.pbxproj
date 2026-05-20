@@ -8,8 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		53DFF9A82FBC9E680073B717 /* NobodyWho Watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 53DFF9A72FBC9E680073B717 /* NobodyWho Watch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		53DFF9BB2FBCA1580073B717 /* NobodyWho in Frameworks */ = {isa = PBXBuildFile; productRef = 53DFF9BA2FBCA1580073B717 /* NobodyWho */; };
+		53DFFC5C2FBDB4250073B717 /* NobodyWho in Frameworks */ = {isa = PBXBuildFile; productRef = 53DFFC5B2FBDB4250073B717 /* NobodyWho */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		53DFF9D02FBC9E6A0073B717 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 53DFF98A2FBC9E2A0073B717 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 53DFF9A62FBC9E680073B717;
+			remoteInfo = "NobodyWho Watch";
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		53DFF9B52FBC9E690073B717 /* Embed Watch Content */ = {
@@ -48,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				53DFF9BB2FBCA1580073B717 /* NobodyWho in Frameworks */,
+				53DFFC5C2FBDB4250073B717 /* NobodyWho in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -86,6 +96,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				53DFF9D12FBC9E6A0073B717 /* PBXTargetDependency */,
 			);
 			name = "NobodyWho iOS";
 			packageProductDependencies = (
@@ -111,7 +122,7 @@
 			);
 			name = "NobodyWho Watch";
 			packageProductDependencies = (
-				53DFF9BA2FBCA1580073B717 /* NobodyWho */,
+				53DFFC5B2FBDB4250073B717 /* NobodyWho */,
 			);
 			productName = "watch Watch App";
 			productReference = 53DFF9A72FBC9E680073B717 /* NobodyWho Watch.app */;
@@ -145,15 +156,15 @@
 			mainGroup = 53DFF9892FBC9E2A0073B717;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				53DFF9B92FBCA1580073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */,
+				53DFFC5A2FBDB4250073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 53DFF9932FBC9E2A0073B717 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				53DFF9A12FBC9E680073B717 /* NobodyWho iOS */,
 				53DFF9A62FBC9E680073B717 /* NobodyWho Watch */,
+				53DFF9A12FBC9E680073B717 /* NobodyWho iOS */,
 			);
 		};
 /* End PBXProject section */
@@ -184,6 +195,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		53DFF9D12FBC9E6A0073B717 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 53DFF9A62FBC9E680073B717 /* NobodyWho Watch */;
+			targetProxy = 53DFF9D02FBC9E6A0073B717 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		53DFF99B2FBC9E2C0073B717 /* Debug */ = {
@@ -246,6 +265,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 4;
 			};
 			name = Debug;
 		};
@@ -301,6 +321,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -312,6 +333,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BWQCPDR8RH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "NobodyWho Watch";
@@ -321,8 +343,12 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.nobodywho.watch.watchkitapp;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-Wl,-w",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.valkyrie.ai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -344,6 +370,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BWQCPDR8RH;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "NobodyWho Watch";
@@ -353,8 +380,12 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.nobodywho.watch.watchkitapp;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-Wl,-w",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.valkyrie.ai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -374,13 +405,16 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				INFOPLIST_KEY_CFBundleDisplayName = watch;
+				DEVELOPMENT_TEAM = BWQCPDR8RH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NobodyWho;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.nobodywho.watch;
+				PRODUCT_BUNDLE_IDENTIFIER = com.valkyrie.ai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -389,13 +423,16 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				INFOPLIST_KEY_CFBundleDisplayName = watch;
+				DEVELOPMENT_TEAM = BWQCPDR8RH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NobodyWho;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.nobodywho.watch;
+				PRODUCT_BUNDLE_IDENTIFIER = com.valkyrie.ai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -432,20 +469,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		53DFF9B92FBCA1580073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */ = {
+		53DFFC5A2FBDB4250073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/nobodywho-ooo/nobodywho-swift.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 2.0.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		53DFF9BA2FBCA1580073B717 /* NobodyWho */ = {
+		53DFFC5B2FBDB4250073B717 /* NobodyWho */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53DFF9B92FBCA1580073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */;
+			package = 53DFFC5A2FBDB4250073B717 /* XCRemoteSwiftPackageReference "nobodywho-swift" */;
 			productName = NobodyWho;
 		};
 /* End XCSwiftPackageProductDependency section */
