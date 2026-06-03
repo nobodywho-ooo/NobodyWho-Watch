@@ -13,4 +13,4 @@ You can download the app [here](https://apps.apple.com/us/app/nobodywho-wrist/id
 
 Even if this Apple Watch app works without any iOS companion app, but Apple still requires an empty iOS app in the Xcode project, since a standalone watchOS app is submitted in the App Store Connect like an iOS app.
 
-Note: Currently, you can run the project on a physical watch, but the release build is broken. This is because NobodyWho's swift bindings don't support arm64_32 (old Apple Watch). A release build without arm64_32 support works, but the binaries gets rejected by Apple.
+**Note**: Currently, you can run the project on a physical watch, but the release build is broken. This is because NobodyWho's swift bindings don't support arm64_32 (old Apple Watch). A release build without arm64_32 support works, but the binaries gets rejected by Apple.
