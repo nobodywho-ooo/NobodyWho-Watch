@@ -9,7 +9,7 @@
 
 The world's first Apple Watch app that can run AI locally, powered by **[NobodyWho](https://github.com/nobodywho-ooo/nobodywho)**, a library designed to run LLMs locally and efficiently on any device.
 
-You can download the app [here](https://apps.apple.com/us/app/nobodywho-wrist/id6762020355?platform=watch).
+[![App Store Badge](./app-store-badge.png)](https://apps.apple.com/us/app/nobodywho-wrist/id6762020355?platform=watch)
 
 Even if this Apple Watch app works without any iOS companion app, but Apple still requires an empty iOS app in the Xcode project, since a standalone watchOS app is submitted in the App Store Connect like an iOS app.
 
